@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Create Account — Mockup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+   
+    <section class="card-wrap">
+      <form class="card" autocomplete="off" novalidate>
+        <header class="card-header">
+          <h1>Create Account</h1>
+        </header>
+
+        <div class="card-body">
+          <div class="row two-col">
+            <label class="field">
+              <span class="label">First name <small>*</small></span>
+              <input type="text" placeholder="enter your first name" required>
+            </label>
+
+            <label class="field">
+              <span class="label">Last name</span>
+              <input type="text" placeholder="enter your last name">
+            </label>
+          </div>
+
+          <label class="field">
+            <span class="label">Email <small>*</small></span>
+            <input type="email" placeholder="enter your email" required>
+          </label>
+
+          <div class="row two-col">
+            <label class="field">
+              <span class="label">Password <small>*</small></span>
+              <input type="password" placeholder="enter your password" required>
+            </label>
+
+            <label class="field">
+              <span class="label">Confirm Password <small>*</small></span>
+              <input type="password" placeholder="enter your password again" required>
+            </label>
+          </div>
+
+          <div class="row two-col form-inline">
+            <fieldset class="fieldset small">
+              <legend>Gender</legend>
+              <label class="inline"><input type="radio" name="gender" checked> Male</label>
+              <label class="inline"><input type="radio" name="gender"> Female</label>
+            </fieldset>
+
+            <fieldset class="fieldset small">
+              <legend>Hobbies</legend>
+              <label class="inline"><input type="checkbox"> Music</label>
+              <label class="inline"><input type="checkbox"> Sports</label>
+              <label class="inline"><input type="checkbox"> Travel</label>
+              <label class="inline"><input type="checkbox"> Movies</label>
+            </fieldset>
+          </div>
+
+          <div class="row two-col">
+            <label class="field">
+              <span class="label">Source of Income</span>
+              <select size="2">
+                <option>Employed</option>
+              </select>
+            </label>
+
+            <label class="field income-field">
+              <span class="label">Income</span>
+              <div class ="income">
+                <input type="range" min="0" max="100000" value="20000" class="range">
+                <span class="income-value">20K</span>
+              </div>
+            </label>
+          </div>
+
+          <div class="row two-col">
+            <label class="field">
+              <span class="label">Upload Profile Picture</span>
+              <input type="file">
+            </label>
+
+            <label class="field">
+              <span class="label">Age</span>
+              <input type="number" min="0" placeholder="18" value="18">
+            </label>
+          </div>
+
+          <label class="field">
+            <span class="label">Bio</span>
+            <textarea rows="4" placeholder="Tell us about yourself..."></textarea>
+          </label>
+        </div>
+
+        <footer class="card-footer">
+          <button type="submit" class="btn create">Create</button>
+        </footer>
+      </form>
+    </section>
+
+    <p class="caption">Be as close as possible from this mock up</p>
+  </main>
+</body>
+</html>

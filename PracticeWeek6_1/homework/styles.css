@@ -1,0 +1,211 @@
+:root{
+  --outer-bg: #f6f9fa;
+  --teal: #2b8f8e;
+  --muted: #108787;
+  --card-bg: #fff;
+  --panel: #6abe10;
+  --accent: #12b397;
+  --border: rgba(0,0,0,0.07);
+  --heading: #4a4a4a;
+  --radius: 12px;
+  --shadow: 0 6px 18px rgba(0,0,0,0.12);
+  --max-width: 520px;
+  --gap: 14px;
+  --small: 13px;
+}
+
+/* basic reset */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: linear-gradient(180deg,#f3f7f8 0%, #eef6f6 100%);
+  color:#2d312e;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding:10px 20px;
+  display:flex;
+  justify-content:center;
+}
+
+/* page layout */
+.page{
+  width:100%;
+  max-width:980px;
+  margin:0 auto;
+  text-align:center;
+}
+
+.mock-ref{
+  width:110px;
+  opacity:.18;
+  margin:0 auto 18px;
+  display:block;
+  border-radius:6px;
+}
+
+/* outer decorative panel */
+.card-wrap{
+  display:flex;
+  justify-content:center;
+  padding:12px;
+}
+
+.card{
+  width:100%;
+  max-width:var(--max-width);
+  background: linear-gradient(180deg, #e6f0f0 0%, #e0efef 50%), var(--card-bg);
+  padding:0;
+  border-radius:14px;
+  box-shadow: var(--shadow);
+  border: 20px solid rgba(45,103,106,.9);
+  overflow:hidden;
+}
+
+/* header */
+.card-header{
+  background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(255,255,255,0.9));
+  padding:18px 20px;
+  border-bottom:1px solid var(--border);
+  text-align:center;
+}
+.card-header h1{
+  margin:0;
+  font-size:20px;
+  color:var(--heading);
+  font-weight:700;
+  letter-spacing:.2px;
+}
+
+/* body */
+.card-body{
+  padding:18px 22px;
+  background:linear-gradient(180deg,#ffffff 0%, #f7faf9 100%);
+}
+
+.field{
+  display:block;
+  margin-bottom:var(--gap);
+  text-align:left;
+}
+
+.label{
+  display:block;
+  font-size:var(--small);
+  color:var(--muted);
+  margin-bottom:6px;
+  font-weight:600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select,
+textarea,
+input[type="file"]{
+  width:100%;
+  padding:9px 10px;
+  border:1px solid rgba(0,0,0,0.08);
+  border-radius:6px;
+  background:#fff;
+  font-size:14px;
+  outline:none;
+  transition:box-shadow .12s, border-color .12s;
+}
+input:focus, textarea:focus, select:focus {
+  box-shadow:0 0 0 3px rgba(33,150,140,0.08);
+  border-color:var(--teal);
+}
+
+/* two column rows */
+.row.two-col{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:12px;
+}
+
+/* small fieldsets (gender/hobbies) */
+.fieldset{
+  border:0;
+  padding:0;
+}
+.fieldset legend{
+  font-size:13px;
+  margin-bottom:8px;
+  color:var(--muted);
+  font-weight:700;
+}
+.inline{
+  display:inline-flex;
+  gap:8px;
+  align-items:center;
+  margin-right:8px;
+  font-size:13px;
+  color:#4d4d4d;
+}
+.form-inline{
+  align-items:center;
+}
+
+/* income control style */
+.income{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.range{flex:1}
+.income-value{
+  min-width:46px;
+  background:var(--accent);
+  color:white;
+  font-weight:700;
+  text-align:center;
+  padding:6px 8px;
+  border-radius:6px;
+  font-size:13px;
+}
+
+/* big textarea */
+textarea{
+  resize:vertical;
+  min-height:78px;
+}
+
+/* footer & button */
+.card-footer{
+  padding:14px 20px;
+  border-top:1px solid var(--border);
+  display:flex;
+  justify-content:flex-end;
+  background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.6));
+}
+.btn{
+  border:0;
+  padding:10px 18px;
+  font-weight:700;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:14px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.08);
+}
+.btn.create{
+  background:var(--accent);
+  color:#fff;
+}
+
+/* caption */
+.caption{
+  margin-top:12px;
+  font-style:italic;
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* responsive */
+@media (max-width:560px){
+  .row.two-col{grid-template-columns: 1fr}
+  .card{border-width:3px}
+  .mock-ref{display:none}
+}
